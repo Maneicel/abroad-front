@@ -1,0 +1,9 @@
+@font-face {
+  font-family: 'Lob';
+  src: url(../../public/fonts/Lobster-Regular.ttf);
+}
+
+#MainBox {
+    padding-left: 15%;
+    padding-right: 15%;
+}
