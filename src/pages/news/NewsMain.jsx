@@ -27,7 +27,7 @@ export default function NewsMain() {
   useEffect(() => {
     axios.get('/news')
       .then(res => setNewsList(res.data))
-      .catch(err => console.error('🛑 뉴스 API 호출 실패:', err))
+      .catch(err => console.error('🛑 뉴스 API asdasddas호출 실패:', err))
       .finally(() => setLoading(false));
   }, []);
 
